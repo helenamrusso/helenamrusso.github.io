@@ -1,0 +1,83 @@
+Provider: Silverchair
+Database: AmericanChemicalSociety
+Content: text/plain; charset="UTF-8"
+
+TY  - JOUR
+AU  - Agongo, Julius
+AU  - Panga, Subhaskar R.
+AU  - Xing, Shipei
+AU  - Charron-Lamoureux, Vincent
+AU  - Gouda, Harsha
+AU  - Yeboah, Simpa K.
+AU  - Devine, Robert N.
+AU  - El Abiead, Yasin
+AU  - Nelson, Megan R.
+AU  - Patan, Abubaker
+AU  - Terrazas, Marvic Carrillo
+AU  - Kvitne, Kine Eide
+AU  - Seo, Jeong In
+AU  - Rajkumar, Prajit
+AU  - Giddings, Sadie
+AU  - Mannochio-Russo, Helena
+AU  - Zemlin, Jasmine
+AU  - Mohanty, Ipsita
+AU  - Sala-Climent, Marta
+AU  - Zuffa, Simone
+AU  - Hu, Zhewen
+AU  - Deleray, Victoria
+AU  - Zhao, Haoqi Nina
+AU  - Caraballo-Rodriguez, Andres Mauricio
+AU  - Wang, Crystal X.
+AU  - Williams, Claire E.
+AU  - Williams, Candace L.
+AU  - Nunes, Wilhan D. Gonçalves
+AU  - Dorrestein, Kathleen
+AU  - Cao, Jennifer
+AU  - Shepherd, Isabelle
+AU  - Bock, Rachel
+AU  - Paz-Gonzalez, Rocio
+AU  - Roethler, Nathaniel
+AU  - Jinich, Adrian
+AU  - Burnett, Lindsey A.
+AU  - Carver, Jeremy
+AU  - Arnatt, Christopher K.
+AU  - Murray, Iain A.
+AU  - Knight, Rob
+AU  - Guma, Monica
+AU  - Hagey, Lee R.
+AU  - Perdew, Gary H.
+AU  - Bandeira, Nuno
+AU  - Wang, Mingxun
+AU  - Chu, Hiutung
+AU  - Siegel, Dionicio
+AU  - Dorrestein, Pieter C.
+T1  - Combinatorial Steroid
+and Drug Metabolism Hidden in
+Plain Sight
+PY  - 2026
+Y1  - 2026/12/15
+DO  - 10.1021/jacs.6c18000
+JO  - Journal of the American Chemical Society
+JA  - Journal American Chemical Society
+SN  - 0002-7863
+AB  - Reductive amination is a candidate route to a previously
+unrecognized
+class of metabolites, alkamines, whose MS/MS signals are detectable
+across species, organs, and biological contexts in previously collected
+but unannotated metabolomics data. Their host- and exposure-specific
+distributions, together with 77% of the alkamines being absent from
+PubChem, reveal a systematic gap in current chemical data resources.
+The occurrence of bile acid/steroid- and drug-derived alkamines suggests
+that steroid and drug metabolism may be more chemically diverse than
+captured by current metabolomics annotation frameworks. Whether alkamines
+extend conventional Phase I and II drug metabolism is a hypothesis
+that requires in vivo exposure and activity data. These findings suggest
+that the combinatorial formation of metabolites from endogenous and
+xenobiotic carbonyls and amines may be one source of metabolomic dark
+matter and a chemical blind spot in untargeted metabolomics.
+Y2  - 12/17/2026
+UR  - https://doi.org/10.1021/jacs.6c18000
+ER  - 
+
+
+
