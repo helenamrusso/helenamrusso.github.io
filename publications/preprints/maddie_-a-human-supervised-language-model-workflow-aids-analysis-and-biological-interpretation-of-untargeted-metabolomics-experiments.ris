@@ -1,0 +1,26 @@
+TY  - JOUR
+T1  - MADDIE: A human-supervised language model workflow aids analysis and biological interpretation of untargeted metabolomics experiments
+JF  - bioRxiv
+DO  - 10.64898/2026.12.12.773540
+SP  - 2026.12.12.773540
+AU  - Heath, Hannah
+AU  - De Pessemier, Britta
+AU  - Patel, Lucas
+AU  - Wang, Crystal X.
+AU  - Lee, Kyungha
+AU  - Seo, Jeong In
+AU  - Caraballo-Rodríguez, Andrés Mauricio
+AU  - Nelson, Megan R
+AU  - Zemlin, Jasmine
+AU  - Charron-Lamoureux, Vincent
+AU  - Kang, Kyo Bin
+AU  - Wang, Mingxun
+AU  - Brito, Alex
+AU  - Mannochio-Russo, Helena
+AU  - Knight, Rob
+AU  - La Frano, Michael R.
+AU  - Dorrestein, Pieter C.
+Y1  - 2026/01/01
+UR  - http://biorxiv.org/content/early/2026/12/20/2026.12.12.773540.abstract
+N2  - Untargeted metabolomics can reveal rich biology, but the complexity of analysis, annotation, and interpretation keeps it out of reach for non-experts. We created a human-supervised large language model skill that contextualizes data analysis around a user&#039;s question, hypothesis, or project goal. Applied to public datasets, it recovered published biology, identified previously unreported patterns, and proposed testable hypotheses, all within hours and while flagging data limitations.Competing Interest StatementP.C.D. is an advisor to and holds equity in Cybele, BileOmix, and Sirenas and is a scientific co-founder of, is an advisor to, receives income from and/or holds equity in Ometa, Enveda, and Arome with prior approval by the University of California, San Diego. P.C.D. also consulted for DSM Animal Health in 2023. R.K. is a scientific advisory board member, and consultant for BiomeSense, Inc., has equity and receives income. He is a scientific advisory board member and has equity in GenCirq. He has equity in and acts as a consultant for Cybele. The terms of these arrangements have been reviewed and approved by the University of California, San Diego in accordance with its conflict of interest policies. MW is a cofounder of Ometa Labs LLC, Turia Biosciences, and Bioaligned Labs. National Institutes of Health, U24DK133658, T32GM007198, F30AG094275National Research Foundation of Korea, RS-2024-00411768, RS-2025-25424053
+ER  - 
