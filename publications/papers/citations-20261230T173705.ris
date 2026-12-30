@@ -1,0 +1,52 @@
+Provider: Silverchair
+Database: AmericanChemicalSociety
+Content: text/plain; charset="UTF-8"
+
+TY  - JOUR
+AU  - Santos do Rosário, Marcelino
+AU  - Aguiar-Souza, Otávio
+AU  - Letícia Pires dos Santos, Ana
+AU  - Dussán, Kelly Johana
+AU  - da Rocha, Claudia Quintino
+AU  - Rodrigues, Juliana
+AU  - Bronzel-Júnior, João Luiz
+AU  - Garcez Lohmann, Lúcia
+AU  - Mannochio-Russo, Helena
+AU  - Bolzani, Vanderlan da Silva
+T1  - Untargeted UHPLC-MS/MS
+Metabolomics Integrated with
+Chemometric Optimization Reveals Chemical Diversity across Six Bignoniaceae
+Species
+PY  - 2026
+Y1  - 2026/12/30
+DO  - 10.1021/acsomega.6c10267
+JO  - ACS Omega
+JA  - ACS Omega
+SN  - 2470-1343
+AB  - Bignoniaceae is a chemically diverse plant family whose
+specialized
+metabolites provide valuable insights for phytochemical, biological,
+and evolutionary studies. Here, we established an integrated, reproducible
+workflow to map the specialized metabolite diversity in six Bignoniaceae
+species representing major taxonomic groups within the family. Extraction
+conditions were optimized using a simplex-centroid mixture design,
+identifying EtOH:H2O (7:3) as the optimal extraction solvent,
+while chromatographic separation was refined through Design of Experiments
+(DoE), establishing robust UHPLC-MS/MS conditions (5–54% ACN
+acidified with 0.1% formic acid during 14 min, 0.35 mL min–1 and 24 °C oven temperature) for untargeted metabolomics. Multivariate
+analyses, including principal component analysis (PCA) and hierarchical
+cluster analysis (HCA) revealed distinct metabolite profiles among
+the analyzed specimens. MS/MS spectral annotation enabled the putative
+annotation of 42 metabolites belonging to multiple chemical classes,
+including flavonoids, iridoids, phenylethanoids, and other phenolic
+compounds. By integrating statistically optimized sample preparation
+and chromatographic method development with untargeted metabolomics
+and molecular networking, this study provides a robust analytical
+framework for exploring Bignoniaceae chemodiversity and supports future
+chemotaxonomic, phytochemical, and bioactivity-guided investigations.
+Y2  - 12/30/2026
+UR  - https://doi.org/10.1021/acsomega.6c10267
+ER  - 
+
+
+
